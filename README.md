@@ -1,0 +1,14 @@
+
+<h2> Hie I'm Ajay :)</h2>
+<img align="right" alt="GIF" src="https://media1.tenor.com/images/9fb771fb621c29b0a2eae945b5ceeeb3/tenor.gif" width="200"/>
+
+ 🔭 I’m currently exploring the realms of `Computer Science`<br>
+ 🌱 Playing with `Algorithms`<br >
+ 💚 I love `Building Solution`.
+  <br>
+
+
+<p align="center"> 
+  <a href="https://www.linkedin.com/in/aj64bit/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:ajitgavade02@outlook.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://drive.google.com/drive/u/0/folders/16rFkBoh4XAyRaAbbGH81WiuGjW7Trx3x" target="_blank"><img src="https://img.shields.io/badge/RESUME📄-0077B5?style=for-the-badge&logo=Download&logoColor=blue"/></a>
